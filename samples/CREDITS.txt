@@ -1,0 +1,25 @@
+﻿AURUM STUDIO で使っている楽器の生音サンプル
+（どれも Creative Commons 表示 3.0 = CC-BY 3.0  https://creativecommons.org/licenses/by/3.0/ ）
+
+アプリ側でしている加工：頭の無音を詰める・長い録音の終わりをフェードして切る・音ごとの音量ムラをならす。
+
+piano/   Salamander Grand Piano（Yamaha C5）
+         作者：Alexander Holm  ライセンス：CC-BY 3.0
+         取得元：Tone.js の公開音源 https://github.com/Tonejs/audio （salamander/）
+
+guitar/  アコースティックギター
+         録音：University of Iowa Electronic Music Studios（http://theremin.music.uiowa.edu/）
+         編集・配布：Nicholaus P. Brosowsky「tonejs-instruments」 https://github.com/nbrosowsky/tonejs-instruments
+         ライセンス：CC-BY 3.0（tonejs-instruments のサンプルとして）
+
+eguitar/ エレキギター
+         録音：Karoryfer Samples（https://www.karoryfer.com/karoryfer-samples）
+         編集・配布：Nicholaus P. Brosowsky「tonejs-instruments」
+         ライセンス：CC-BY 3.0
+
+bass/    エレキベース
+         録音：Karoryfer Samples
+         編集・配布：Nicholaus P. Brosowsky「tonejs-instruments」
+         ライセンス：CC-BY 3.0
+
+2026-12-04 に上記から取得。
